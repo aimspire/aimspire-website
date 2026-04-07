@@ -483,6 +483,30 @@ html,body{background:#07101f !important;margin:0 !important;padding:0 !important
 }
 .bd-active:hover{color:var(--white);border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
 
+
+/* Brighter hero ghost buttons */
+.bh-bright{
+  color:var(--white) !important;
+  border-color:rgba(255,255,255,0.28) !important;
+  background:rgba(255,255,255,0.08) !important;
+}
+.bh-bright:hover{
+  background:rgba(255,255,255,0.14) !important;
+  border-color:rgba(255,255,255,0.4) !important;
+}
+/* Product price */
+.prod-price{
+  display:inline-flex;align-items:baseline;gap:4px;
+  margin-bottom:16px;margin-top:4px;
+}
+.price-amount{
+  font-size:28px;font-weight:900;color:var(--blue);
+  letter-spacing:-.02em;
+  text-shadow:0 0 20px var(--blue-glow);
+}
+.price-currency{font-size:16px;font-weight:700;color:var(--blue);opacity:.85}
+.price-note{font-size:12px;color:var(--gray);margin-left:6px}
+
 </style>
 </head>
 <body>
@@ -497,7 +521,7 @@ html,body{background:#07101f !important;margin:0 !important;padding:0 !important
     <a href="#about" class="nl">Về chúng tôi</a>
     <a href="#who" class="nl">Cho ai</a>
     <a href="#newsletter" class="nl">Newsletter</a>
-    <a href="#" class="nl">Sản phẩm</a>
+    <a href="#product" class="nl">Sản phẩm</a>
     <a href="https://aimspiredaily.beehiiv.com/" target="_blank" class="nc">Tham gia Newsletter</a>
   </div>
 </nav>
@@ -514,8 +538,8 @@ html,body{background:#07101f !important;margin:0 !important;padding:0 !important
   <p class="hero-sub">Cho những người trẻ đang tìm hướng đi riêng — một góc nhìn chân thật, tích cực và sâu sắc hơn về cuộc sống.</p>
   <div class="hero-btns">
     <a href="#about" class="bg">Khám phá</a>
-    <a href="https://aimspiredaily.beehiiv.com/" target="_blank" class="bh">Newsletter</a>
-    <a href="#product" class="bd bd-active">Sản phẩm</a>
+    <a href="https://aimspiredaily.beehiiv.com/" target="_blank" class="bh bh-bright">Newsletter</a>
+    <a href="#product" class="bh bh-bright">Sản phẩm</a>
   </div>
 </section>
 
@@ -686,6 +710,7 @@ html,body{background:#07101f !important;margin:0 !important;padding:0 !important
       <!-- Info -->
       <div class="prod-info">
         <h3 class="prod-title">Kho Tư Liệu Điện Ảnh</h3>
+        <div class="prod-price"><span class="price-amount">150.000</span><span class="price-currency"> VND</span><span class="price-note"> · Thanh toán một lần</span></div>
         <p class="prod-desc">Bộ tư liệu cinematic chất lượng cao dành riêng cho creator Việt — tải về, dùng ngay, không cần tìm kiếm thêm.</p>
 
         <!-- Stats -->
@@ -715,10 +740,10 @@ html,body{background:#07101f !important;margin:0 !important;padding:0 !important
 
         <!-- Buttons -->
         <div class="prod-btns">
-          <a href="#" class="prod-btn-main"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <a href="#" class="prod-btn-main" href="https://aimspire.lemonsqueezy.com/checkout" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Thanh toán quốc tế
           </a>
-          <a href="#" class="prod-btn-vn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          <a href="#" class="prod-btn-vn" href="https://docs.google.com/forms/d/e/1FAIpQLScwJNswM_USIxglGHt3HxpMAeTdz7LJ6pqnZcHXgKpx_RFcJw/viewform?usp=share_link&ouid=115156097887625119688" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
             Thanh toán mã QR
           </a>
         </div>
